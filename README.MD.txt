@@ -1,0 +1,2 @@
+# Automated European Job Fetcher
+A Python ETL pipeline that fetches Data Analyst and IT roles (3+ years experience, visa sponsorship, posted within 7 days) from Arbeitnow, Remotive, Himalayas, and Apify, and merges them into a local SQL Server database.

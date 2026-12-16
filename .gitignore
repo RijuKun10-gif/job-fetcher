@@ -1,0 +1,4 @@
+.env
+job_fetch_log.txt
+__pycache__/
+*.pyc
